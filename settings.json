@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./ensae-prog25/code",
+        "./ensae-prog25/tests"
+    ]
+}
